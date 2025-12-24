@@ -1,0 +1,24 @@
+.pune{
+
+    height: 20%;
+    width: 100%;
+    background-color: rgb(4, 174, 241);
+    text-align:center ;
+    color: white;
+}
+
+.maim{
+
+    border: 10px;
+
+    height: 100%;
+    width: 100%;
+    color: aqua;
+    background-color: aqua;
+    background: fixed;
+}
+
+.pro{
+
+    color: red;
+}
